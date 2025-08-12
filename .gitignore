@@ -1,0 +1,40 @@
+## Build and project-related files
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+
+## Visual Studio-related files
+.vs/
+*.suo
+*.user
+*.pdb
+*.bak
+*.log
+*.ncb
+*.scc
+*.vssscc
+*.userprefs
+*.csproj.user
+
+## NuGet-related files
+packages/
+*.nupkg
+*.cache
+*.props
+*.targets
+
+## Rider-related files
+.idea/
+
+## Miscellaneous
+[Tt]humbs.db
+*.exe
+*.dll
+*.com
+*.lib
+*.so
+*.a
+*.pdb
+*.lock.json
+secrets.json
